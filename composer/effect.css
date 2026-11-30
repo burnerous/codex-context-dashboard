@@ -59,6 +59,12 @@
   display: block;
   flex: none;
 }
+/* Woodfish applies its corner shape to all elements, including icon strokes. */
+[data-codex-usage-preview] :is(.cup-usage-icon, .cup-context-ring, .cup-refresh-icon),
+[data-codex-usage-preview] .cup-usage-icon::before,
+[data-codex-usage-preview] .cup-usage-icon::after {
+  corner-shape: round;
+}
 [data-codex-usage-preview] .cup-speed-icon {
   width: 16px;
   height: 13px;
